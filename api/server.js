@@ -23,7 +23,7 @@ if (!mongoose.connection.readyState) {
 }
 
 // Routes
-app.post("/api/contact", async (req, res) => {
+app.post("/contact", async (req, res) => {
   try {
     const contact = new Contact(req.body);
     await contact.save();
@@ -34,7 +34,7 @@ app.post("/api/contact", async (req, res) => {
   }
 });
 
-app.get("/api/clients", async (req, res) => {
+app.get("/clients", async (req, res) => {
   try {
     const clients = await Contact.find();
     res.status(200).json(clients);
