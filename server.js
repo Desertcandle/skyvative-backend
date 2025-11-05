@@ -4,7 +4,7 @@ import express from "express";
 import mongoose from "mongoose";
 import cors from "cors";
 import dotenv from "dotenv";
-import Contact from "../models/Contact.js";
+import Contact from "./models/Contact.js";
 
 dotenv.config();
 const app = express();
